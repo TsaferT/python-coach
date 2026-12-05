@@ -1,0 +1,18 @@
+{
+  "title": "Практическая работа — исходники преподавателя",
+  "source": "OpenCode session export",
+  "messages": [
+    {
+      "type": "shell",
+      "command": "cmd.exe /d /c \"tools\\run_batch.cmd\"",
+      "exit": 0,
+      "output": "Report: 3 products; 3 official announcement links.\r\nPhotos: 12 originals, 12 JPEG copies at 1280px. 10 upscaled, first frame used for 4 GIFs. Resize 0.89 s.\r\nSales: 30 rows in 3 source CSV files. Monthly totals 707410.00/808240.00/987750.00 RUB.\r\nDocument: ai_agent_work.pdf, 15 pages and 3 summary sentences.\r\nDocument: ai_roi_business.pdf, 13 pages and 3 summary sentences.\r\nDocument: language_models_architecture.pdf, 25 pages and 3 summary sentences.\r\nLAB_REPORT_AND_BATCH_OK\r\n"
+    },
+    {
+      "type": "shell",
+      "command": "cmd.exe /d /c \"tools\\run_batch.cmd verify\"",
+      "exit": 0,
+      "output": "LAB_VERIFIED: 5 groups in 1.578 s.\r\n"
+    }
+  ]
+}

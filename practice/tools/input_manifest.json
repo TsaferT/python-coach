@@ -1,0 +1,31 @@
+{
+  "repository": "https://gitverse.ru/AShukhman/Open_Code_lab",
+  "commit": "855d08f90fb42d5044820d6b3ab34cdb44f74be4",
+  "input_directory": "https://gitverse.ru/AShukhman/Open_Code_lab/content/master/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_OpenCode/practice",
+  "files": {
+    "data": {
+      "photo_source_01.jpg": "fe899d541d81d457a444e4f947043e00b4efbd7c59f68d2ff7e5352ed8cbf722",
+      "photo_source_02.jpg": "808ab02218473e719f21dfede9e3848da49ff885482d760784340e8d95aa07e7",
+      "photo_source_03.jpg": "c77ecf4d15783ab66c6af598f82eca133b6459ca1f245e716f55b93e24199e53",
+      "photo_source_04.jpg": "701567b6f9d8b490b0f7ce32e897e17e4d0e7fc72eaf852331823c7bef1c5320",
+      "photo_source_05.jpg": "00911bbe35f55283bf1c6bf4b48c21f9a4f60a082e879678422b95af5a55e038",
+      "photo_source_06.jpg": "eeb68ab5646c0a914eb3a93e078a52ce39911f9f68397b6c2375cea2d5f5d18e",
+      "photo_source_07.jpg": "301f3f0113c074b777142e31f5b119fcf57fefe85a633a923b864cb3b3054ef0",
+      "photo_source_08.jpg": "9a26ab20566be2a1ab8595b082e8b7467b3730e8c960847873022a9b0a98d86c",
+      "photo_source_09.jpg": "b0a80373842dd50a36f316d0dac43c2209864ec5dd8b7253786e570f8ca9633c",
+      "photo_source_10.jpg": "b67d9bd02cbccc322a1da874ba3d0f037c8b86f06209e7a217a3aa486c0e4376",
+      "photo_source_11.jpg": "ae92905f33e2e01fdbaa5c3f20f5b1d6dbb047af2b20f0d83958cc5f80a98c87",
+      "photo_source_12.jpg": "9190e85922e20eccf1d9f39654ea938c9b174976405d3a8c8703569361c28ce9"
+    },
+    "tables": {
+      "sales_2026-01.csv": "db5fa00f7b8d172682db3ec581602d3782a1e95b4834d018430e73912717e4eb",
+      "sales_2026-02.csv": "0e638bd016c400abc07701c27ec7b71e8552d4440ac48fccb7d106e27b671a91",
+      "sales_2026-03.csv": "638f2c40f174ed0725cfe16887ed07757745853b01a5ea683b18e014f86188d1"
+    },
+    "docs": {
+      "ai_agent_work.pdf": "8b0a321d16607e376bceddf91767c0661ca8975f1589a58f0a6f8f67d15b97db",
+      "ai_roi_business.pdf": "3d5a9effe45ee4d97c2c032343769ad2ee7cb1d2e45bc901b1cfef1a91dec0ed",
+      "language_models_architecture.pdf": "de517b6bb0810eb3302f8658a6693970686465699ff230d9da90a86d6212b124"
+    }
+  }
+}

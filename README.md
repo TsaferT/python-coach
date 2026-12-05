@@ -1,51 +1,31 @@
-# Python Coach для OpenCode
+# Практическая работа в OpenCode
 
-Python Coach — русскоязычный наставник для тех, кто начинает изучать Python 3. Он объясняет синтаксис на коротких примерах, даёт упражнения с ожидаемым результатом и разбирает код, который ты присылаешь. В одном диалоге можно попросить объяснение, решить задачу и получить подсказку или разбор.
+Проект показывает, как автоматизировать типовые учебные операции в OpenCode. В примере собраны сведения о трёх моделях Raspberry Pi, обработаны выданные преподавателем фотографии, CSV и PDF и проверена презентация из 10 слайдов.
 
-## Быстрый запуск
+## Готовые материалы
 
-Установи [OpenCode 2 CLI](https://opencode.ai/docs/#cli) и [Ollama](https://ollama.com/download) для Windows, macOS или Linux. Запусти Ollama. Если он установлен только как CLI и ещё не запущен, выполни `ollama serve` в отдельном терминале.
+- [Отчёт о Raspberry Pi](practice/report/report.md) с датами данных и ссылками на официальные анонсы.
+- [Презентация PowerPoint](practice/report/presentation.pptx) со сравнительной таблицей, диаграммой и источниками.
+- [Итоги продаж](practice/tables/summary.csv), [саммари статей](practice/tools/pdf_summaries.json) и [соответствие имён фотографий](practice/data/photo_index.csv).
+- [Чек-лист проверки](practice/report/checklist.md) и [журнал выполнения в OpenCode](practice/report/opencode-session.json).
 
-В другом терминале выполни команды.
+## Как получить полный комплект
 
-```sh
-git clone https://github.com/TsaferT/python-coach.git
-cd python-coach
-ollama pull qwen2.5-coder:1.5b
-opencode mini --agent python-coach --model ollama/qwen2.5-coder:1.5b
-```
-
-Модель загружается один раз и отвечает на твоём компьютере без ключа API. Для одного ответа в терминале используй `run` вместо `mini`.
+Понадобятся Git, Python 3 и доступ к GitVerse. Для запуска через интерфейс также установи [OpenCode](https://opencode.ai/docs/#cli).
 
 ```sh
-opencode run --agent python-coach --model ollama/qwen2.5-coder:1.5b "Объясни цикл for на коротком примере."
+git clone https://github.com/TsaferT/opencode-practice.git
+cd opencode-practice
+python -m pip install -r requirements.txt
+python practice/tools/reproduce.py
 ```
 
-Если у тебя уже подключена модель в OpenCode, можно запустить `opencode` из папки проекта и выбрать её через `/models`. Чтобы открыть агента, выбери `python-coach` в `/agents`. [Модели Ollama в OpenCode](https://opencode.ai/docs/providers/#ollama) · [Команды OpenCode](https://opencode.ai/docs/cli/commands/)
+В Linux и macOS команда Python может называться `python3`. Скрипт загружает 18 исходных файлов из закреплённого коммита преподавателя, сверяет SHA-256 и создаёт `practice/data/original/`, `practice/data/resized/`, `practice/tables/all_sales.csv` и три `practice/docs/*.txt`. Затем он сверяет результаты и обновляет чек-лист. [Манифест исходников](practice/tools/input_manifest.json)
 
-## Переносимый запуск на Windows x64
+Чтобы выполнить те же операции через OpenCode, после установки зависимостей перейди в `practice`, запусти `opencode`, нажми `!` для режима оболочки и введи `python tools/reproduce.py`. OpenCode покажет команду, результат и код завершения. [Режим оболочки OpenCode](https://opencode.ai/docs/cli/tui/#shell)
 
-Этот вариант использует OpenCode 2 и переносимый llama.cpp. Скрипт находит установленный OpenCode Desktop или `opencode` в `PATH`. Скачай проект или клонируй его и выполни из его папки.
+Разбор работы, названия слайдов и материал для домашнего задания собраны в [инструкции к практической](practice/README.md).
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Setup-PythonCoach.ps1
-.\Start-PythonCoach.cmd
-```
+## Источники и лицензия
 
-Первая команда загружает и проверяет по SHA-256 движок и компактную модель Qwen2.5 0.5B, всего около 425 МБ. При прерывании повтори команду установки. Затем `Start-PythonCoach.cmd` можно открывать двойным щелчком. Он запускает модель на `127.0.0.1:18641` и останавливает её при выходе из OpenCode. [Сборка llama.cpp для Windows](https://github.com/ggml-org/llama.cpp/releases/tag/b12728) · [Модель Qwen2.5 0.5B](https://ollama.com/library/qwen2.5:0.5b)
-
-## Что спросить у агента
-
-- «Объясни разницу между списком и кортежем на двух примерах».
-- «Дай упражнение на `for` с примером входных данных и ожидаемым результатом».
-- «Вот моё решение. Найди первую ошибку и дай подсказку, как исправить».
-
-Агент разбирает код по тексту диалога. Модель может ошибиться в объяснении или ожидаемом выводе, поэтому сверяй результат с запуском в Python.
-
-## Как это устроено
-
-- [Инструкции агента](.opencode/agents/python-coach.md) задают роль, язык ответов и разрешения инструментов.
-- [Конфигурация OpenCode](opencode.json) регистрирует агента по умолчанию и локальную модель для переносимого запуска на Windows.
-- Скрипты Windows скачивают зависимости в `.local-runtime` и управляют запуском локального сервера модели.
-
-Код и документация распространяются по [лицензии MIT](LICENSE). OpenCode, llama.cpp и модели распространяются по лицензиям своих авторов.
+Готовый код и документация распространяются по [лицензии MIT](LICENSE). Фотографии и статьи берутся из репозитория курса при воспроизведении. [Материалы преподавателя на GitVerse](https://gitverse.ru/AShukhman/Open_Code_lab)

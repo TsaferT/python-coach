@@ -1,1 +1,11 @@
 /.local-runtime/
+__pycache__/
+/.work/
+/practice/.work/
+/practice/data/*.jpg
+/practice/data/original/
+/practice/data/resized/
+/practice/docs/*.pdf
+/practice/docs/*.txt
+/practice/tables/sales_2026-*.csv
+/practice/tables/all_sales.csv

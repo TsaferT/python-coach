@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+*.csv text eol=crlf
+*.pptx binary
